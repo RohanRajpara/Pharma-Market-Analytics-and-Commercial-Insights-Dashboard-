@@ -1,0 +1,6 @@
+{
+  "name": "Pharma Market Analytics & Commercial Insights Dashboard",
+  "description": "A comprehensive global biopharma commercial and market access intelligence platform delivering deep-dive portfolio analytics, cross-country HTA pricing benchmarks, LOE dynamics, geographic penetration, and prioritized commercial recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
