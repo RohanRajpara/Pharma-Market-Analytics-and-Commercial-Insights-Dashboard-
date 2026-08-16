@@ -1,4 +1,4 @@
-# Global Biopharma Commercial Intelligence Platform
+#  BioAccess IQ
 
 An enterprise-grade commercial intelligence and portfolio analytics dashboard designed for life sciences executives, market access teams, brand managers, and commercial strategy leads.
 
